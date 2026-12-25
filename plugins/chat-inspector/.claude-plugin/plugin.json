@@ -1,0 +1,12 @@
+{
+  "name": "chat-inspector",
+  "version": "0.1.0",
+  "description": "A live 'In this chat' view: to-dos, connectors, tools, context files, skills and files Claude is using",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "andy5233k",
+    "url": "https://github.com/andy5233k"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/andy5233k/claude-mods"
+}

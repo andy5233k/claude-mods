@@ -1,0 +1,32 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "andy5233k",
+    "url": "https://github.com/andy5233k"
+  },
+  "metadata": {
+    "description": "Mods for the Claude Code desktop app: a Switchboard panel, live subagent cards, an In this chat inspector and a usage bar"
+  },
+  "plugins": [
+    {
+      "name": "switchboard",
+      "source": "./plugins/switchboard",
+      "description": "One panel for every mod: on/off and show/hide for each, tabs for Subagents, In this chat and Browser, and new mods appear by themselves"
+    },
+    {
+      "name": "agent-watch",
+      "source": "./plugins/agent-watch",
+      "description": "A live panel showing what each subagent is doing: task, model, tokens, time, current step and result"
+    },
+    {
+      "name": "chat-inspector",
+      "source": "./plugins/chat-inspector",
+      "description": "A live 'In this chat' view: to-dos, connectors, tools, context files, skills and files Claude is using"
+    },
+    {
+      "name": "usage-bar",
+      "source": "./plugins/usage-bar",
+      "description": "A bar above the prompt showing how much of your plan's usage limits you've used"
+    }
+  ]
+}
